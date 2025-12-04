@@ -1,0 +1,12 @@
+[tool.poetry]
+name = "sliding-window-max"
+version = "0.1.0"
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "-q"
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
